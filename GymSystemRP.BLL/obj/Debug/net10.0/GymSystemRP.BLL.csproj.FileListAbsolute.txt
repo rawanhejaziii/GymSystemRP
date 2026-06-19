@@ -1,0 +1,15 @@
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\bin\Debug\net10.0\GymSystemRP.BLL.deps.json
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\bin\Debug\net10.0\GymSystemRP.BLL.dll
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\bin\Debug\net10.0\GymSystemRP.BLL.pdb
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\bin\Debug\net10.0\GymSystem.DAL.dll
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\bin\Debug\net10.0\GymSystem.DAL.pdb
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\GymSystemRP.BLL.csproj.AssemblyReference.cache
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\GymSystemRP.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\GymSystemRP.BLL.AssemblyInfoInputs.cache
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\GymSystemRP.BLL.AssemblyInfo.cs
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\GymSystemRP.BLL.csproj.CoreCompileInputs.cache
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\GymSyste.C6AFBC80.Up2Date
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\GymSystemRP.BLL.dll
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\refint\GymSystemRP.BLL.dll
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\GymSystemRP.BLL.pdb
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystemRP.BLL\obj\Debug\net10.0\ref\GymSystemRP.BLL.dll

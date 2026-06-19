@@ -1,0 +1,14 @@
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\bin\Debug\net10.0\GymSystem.DAL.deps.json
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\bin\Debug\net10.0\GymSystem.DAL.runtimeconfig.json
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\bin\Debug\net10.0\GymSystem.DAL.dll
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\bin\Debug\net10.0\GymSystem.DAL.pdb
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\GymSystem.DAL.csproj.AssemblyReference.cache
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\GymSystem.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\GymSystem.DAL.AssemblyInfoInputs.cache
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\GymSystem.DAL.AssemblyInfo.cs
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\GymSystem.DAL.csproj.CoreCompileInputs.cache
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\GymSystem.DAL.dll
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\refint\GymSystem.DAL.dll
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\GymSystem.DAL.pdb
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\GymSystem.DAL.genruntimeconfig.cache
+C:\Users\RORO\Downloads\Assignments IMG\MVC\GymSystemRP\GymSystem.DAL\obj\Debug\net10.0\ref\GymSystem.DAL.dll
